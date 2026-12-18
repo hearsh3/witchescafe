@@ -57,7 +57,7 @@ The chamber took a moment with that image. Somewhere in the gallery a person lau
 
 The bill passed amended, three hundred and eleven to sixty-two. The newspapers split eight to four on whether the Republic had honored its founders or fleeced them, and the twelfth paper ran a cartoon of six statues holding office hours, which sold out its print run twice.
 
-That evening Carlotta walked home along the Averardo canal by the long way, past the vault, and stopped at a café that kept a table for her family and had done since before the Republic. She ordered two coffees. She drank one. The habit had come home from Septimont in a letter three winters ago, described in a bard's looping hand — *the kettle rule, Lottie, you'd approve, it has enforcement provisions* — and Carlotta, who had built a company on the principle that a debt acknowledged is a relationship maintained, had adopted it the way she adopted all sound accounting practices: immediately, and without telling anyone what it cost her.
+That evening Carlotta walked home along the Averardo canal by the long way, past the vault, and stopped at a café that kept a table for her family and had done since before the Republic. She ordered two coffees. She drank one. The habit had come down from the north in a letter, the first winter of the Republic, described in a bard's looping hand — *the kettle rule, Lottie, you'd approve, it has enforcement provisions* — and Carlotta, who had built a company on the principle that a debt acknowledged is a relationship maintained, had adopted it the way she adopted all sound accounting practices: immediately, and without telling anyone what it cost her.
 
 The second cup went cold on schedule.
 
@@ -98,7 +98,7 @@ Anselmo wrote the name in the reserved script, because the Bureau's stylebook wa
 
 "It's my writing," Anselmo said. "It was always my writing."
 
-The fisherman studied him a moment — the sorting look, the one that checked a face against the Commission's bins — and then studied the registration, and then did the thing Ragunnans had invented in Year Two, the small civic sacrament nobody legislated: he decided out loud. "Well. She'll sail proud, in letters like that." And he paid the two-lira fee into the box marked FEES, where the miracle-money used to go, and left.
+The fisherman studied him a moment — the sorting look, the one that checked a face against the Commission's bins — and then studied the registration, and then did the thing Ragunnans had invented in Year Two, the small civic sacrament nobody legislated: he decided out loud. "Well. She'll sail proud, in letters like that." And he paid the two-copper fee into the box marked FEES, where the miracle-money used to go, and left.
 
 At the lunch hour Anselmo ate bread on the Bureau steps with Vittoria from the sixth window, who had been a tide-tax assessor for the Order and now assessed the same tide for the Republic at a lower rate, with a right of appeal, which she described as the same job with the boot removed.
 
@@ -139,17 +139,17 @@ He had begun to suspect they were an oracle. The genuine kind. Assembled the onl
 
 The apples were early that year, and Augusta ate them the way she conducted policy, which is to say completely and beginning with the part others discard, and Galbrena watched her do it from the other end of the bench with a whetstone going in long, even strokes down a blade that had been sharp for an hour.
 
-The bench faced the harbor. Berth Nine lay below them, empty, paid up, the mooring lines coiled and waiting in the shape of the ship they belonged to. Past it the evening fleet was coming in, and past the fleet the water went out to where the water goes.
+The bench faced the harbor. Berth Nine lay below them, empty again this season, paid up, the mooring lines coiled and waiting in the shape of the ship they belonged to. Past it the evening fleet was coming in, and past the fleet the water went out to where the water goes.
 
 "The Senate sent a delegation today," Augusta said.
 
 "I saw them leave." Stroke. "Faces like men who'd bid on a lion and been sold the pricing structure."
 
-"They moved to extend the Ephorate. Mine. Indefinitely." She turned the apple. "The phrasing was *for the duration of the present prosperity.*"
+"They moved to amend the Thursday charter. No jar, no jury, no asking every three winters. Mine. Indefinitely." She turned the apple. "The phrasing was *for the duration of the present prosperity.*"
 
 "The present prosperity being yourself."
 
-"The present prosperity being the games reformed, the Hunt doctrine written, the Tide walls funded, the guilds at peace, and no one, in eleven years, assassinated at a dinner party." Stroke, stroke. "They've fallen in love with the weather and they'd like to legislate the season."
+"The present prosperity being the games reformed, the Hunt doctrine written, the Tide walls funded, the guilds at peace, and no one, in thirty years, assassinated at a dinner party." Stroke, stroke. "They've fallen in love with the weather and they'd like to legislate the season."
 
 Galbrena set the whetstone down.
 
@@ -157,17 +157,17 @@ Thirty years she had watched this woman from rooftops and crowd-edges and the fa
 
 "And you said."
 
-"I tabled it. Asked for costings." A muscle moved in Augusta's jaw, which for Augusta was a soliloquy. "The costing I want doesn't come in their ledgers. I keep thinking about the wolf's city. Their magistrate drills the lower town to survive floods without her. The dragon under their lake told the priestess — this made the letters, Iuno was insufferable about it — that his people are *practicing to need him less*, and that he finds he is proud, and that the pride is inefficient and persists." She finished the apple, core and all. "I rebuilt these games so no one would ever again need to murder their way to my chair. And now the Senate proposes that no one ever sit in it again at all. I've been asking myself since noon which of those two women I am."
+"I sent it back. Asked for costings." A muscle moved in Augusta's jaw, which for Augusta was a soliloquy. "The costing I want doesn't come in their ledgers. I keep thinking about the wolf's city. Their magistrate drills the lower town to survive floods without her. The dragon under their lake told the priestess — this made the letters, Iuno was insufferable about it — that his people are *practicing to need him less*, and that he finds he is proud, and that the pride is inefficient and persists." She finished the apple, core and all. "I rebuilt these games so no one would ever again need to murder their way to my chair. And now the Senate proposes that no one ever sit in it again at all. I've been asking myself since noon which of those two women I am."
 
 "Ask better." Galbrena said it the way she loosed arrows, having already watched the wind for a long time. "You're asking whether you're a tyrant. Wrong hunt. You've no appetite for it; I've watched you refuse three coronations, two of them from your own troops. Ask the true question."
 
 "Which is."
 
-"Whether the city can hold *without* you, or whether you've spent eleven years making yourself the keystone and calling it service." The scarred face stayed turned to the harbor. "I know that architecture. I lived in it. One load-bearing person, and everyone around them building lighter and lighter because the weight was handled. It feels like strength. It's a debt. The interest is paid by whoever's standing there when the keystone comes out."
+"Whether the city can hold *without* you, or whether you've spent thirty years making yourself the keystone and calling it service." The scarred face stayed turned to the harbor. "I know that architecture. I lived in it. One load-bearing person, and everyone around them building lighter and lighter because the weight was handled. It feels like strength. It's a debt. The interest is paid by whoever's standing there when the keystone comes out."
 
 The fleet came in. Somewhere down the hill the evening training bells rang from the fortress, and rang again, younger voices answering older ones, the two-fighter drills Augusta had written into law going through their eight-count in the dusk.
 
-"The kids at the wall," Augusta said finally. "The intake class. Livia's cohort."
+"The kids at the Quarry," Augusta said finally. "Lupa's intake. Tertia's lot."
 
 "The one who fights like you and knows it, or the one who fights like you and doesn't?"
 
@@ -175,7 +175,7 @@ The fleet came in. Somewhere down the hill the evening training bells rang from 
 
 Galbrena turned, at that.
 
-"The autumn exhibition. Two years, maybe three. She'll be ready and I'll be forty-nine, and I am going to take the sand against her in front of the whole hill, and I am going to fight her honestly with everything I have, and she is going to beat me, honestly, with everything I taught her, and every soul in Septimont is going to watch the sun go down in the open air and see that the morning after it, the city is *still there*." Augusta stood, rolled her shoulder, the old campaign shoulder, the one the rain reported on. "Then let the Senate try to extend a woman the whole city watched lose fair. The prosperity will have to learn to be the city's."
+"The autumn exhibition. Two years, maybe three. She'll be ready and I'll be fifty-five, and I am going to take the sand against her in front of the whole hill, and I am going to fight her honestly with everything I have, and she is going to beat me, honestly, with everything I taught her, and every soul in Septimont is going to watch the sun go down in the open air and see that the morning after it, the city is *still there*." Augusta stood, rolled her shoulder, the old campaign shoulder, the one the rain reported on. "Then let the Senate try to extend a woman the whole city watched lose fair. The prosperity will have to learn to be the city's."
 
 "You'll hate it. Losing."
 
@@ -216,7 +216,7 @@ He rarely spoke at assembly. The room turned. For twenty years this man had carr
 
 He said it now.
 
-"I've read the book. I'm in the book. There's a drawing of me in the book, and I'm holding the lilies wrong — I carried them heads-down, any gardener would, the stems drink better — but heads-up made the better picture, so heads-up I hold them, forever, on page twelve." He stood, hat in hands, and the hat rotated slowly as he spoke, an old man's prayer wheel. "Here is what I know about my niece. She sat in that house alone for ten years and made dolls so the quiet would have someone in it. And now the quiet's gone, and there's a queue at her door, and a fee to skip the queue, and last month a pilgrim offered me forty lira for one of the lilies *after* I'd laid it down. I want to say the trade is a desecration. I can't. The trade fed the Rossi family through the bad harvest. The trade put a roof on the school. The trade is forty beds of people who cried at a story that happens to be true, and their money is as good as their crying." The hat stopped. "So build the hostel. Take the levy. But the field behind the house was where she flew her kites, and I'll be asking the Committee to build around the kite-flying ground, and leave it open, and put up one sign only." He sat down. "The sign says: *she was a child here.* No fee."
+"I've read the book. I'm in the book. There's a drawing of me in the book, and I'm holding the lilies wrong — I carried them heads-down, any gardener would, the stems drink better — but heads-up made the better picture, so heads-up I hold them, forever, on page twelve." He stood, hat in hands, and the hat rotated slowly as he spoke, an old man's prayer wheel. "Here is what I know about my niece. She sat in that house alone for ten years and made dolls so the quiet would have someone in it. And now the quiet's gone, and there's a queue at her door, and a fee to skip the queue, and last month a pilgrim offered me forty coppers for one of the lilies *after* I'd laid it down. I want to say the trade is a desecration. I can't. The trade fed the Rossi family through the bad harvest. The trade put a roof on the school. The trade is forty beds of people who cried at a story that happens to be true, and their money is as good as their crying." The hat stopped. "So build the hostel. Take the levy. But the field behind the house was where she flew her kites, and I'll be asking the Committee to build around the kite-flying ground, and leave it open, and put up one sign only." He sat down. "The sign says: *she was a child here.* No fee."
 
 The assembly voted the hostel through, the field stayed open, and the sign went up in the autumn, small, wooden, by the gate. The pilgrims, to the Committee's lasting bafflement, made it the most visited site in town. They stood at the little fence and looked at forty yards of ordinary grass, and something in the ordinariness did the work the reliquaries used to do, except in reverse: it made the story smaller, and the smallness made it enter.
 

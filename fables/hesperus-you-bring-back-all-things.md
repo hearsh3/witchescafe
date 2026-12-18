@@ -110,7 +110,7 @@ Outside, the rose leaned into the light. In the drawer under the terminal, a fre
 
 The silence that followed had a whole sea in it, and both of them let the sea have its turn.
 
-"Then invoice me for the leaves," said Iuno, High Priestess retired, absentee, load-bearing habit, "and listen carefully. We're going to get somebody's daughter back, and I intend to spend everything I ever saved."
+"Then invoice me for the leaves," said Iuno, High Priestess on leave, absentee, load-bearing habit, "and listen carefully. We're going to get somebody's daughter back, and I intend to spend everything I ever saved."
 
 Augusta signed the writs at the kitchen table, an investment authorization and an evacuation corridor and a personal guarantee, with jam on the corner of the third page, using the same pen she had used that morning to renew Cub's kennel license, because that is what a life is: the same pen, doing everything. Then she went out to the garden, laid one hand flat on the copper trellis, and told the rose, which had gotten used to hearing things first:
 
