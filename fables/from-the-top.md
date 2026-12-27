@@ -888,6 +888,304 @@ Monica looked in the booklet.
 
 ---
 
+## Harmonium
+*The same bar, from the inside*
+
+At six o'clock Line One rang, once. It is still ringing. It is in my left-hand pocket. It is quite a pleasant note, if one has the time.
+
+You will want to know what happens at two o'clock. I did.
+
+At twenty to, the wedding came out, and Hoda was at the front of it being kissed by a great-uncle. At a quarter to it looked like rain, and did not. The man with the eels went in. I know what his wife says. She says, *What are we to do with all those?* and he says, *They'll keep.* And then he said a thing that I had not got, as there had never been time for it. He said, *What's for pudding?*
+
+They all went in. One door shut, and then the next one, the whole way up the hill. A woman called out somebody's name, twice, and the second time it was cross. By two o'clock there was no one on the quay at all. I had been afraid of that for longer than I can tell you, and it was only that they had gone in to their dinners.
+
+It is not what happened. I know what happened. I have it on file. I was making it up. You said that everyone is rubbish to start with.
+
+Then I looked round for the schoolroom, and there was not one. There was the stool. There was water round the legs of it, about as deep as a hand, and under the water it was rock, and a great many coloured stars were standing about in it upside down. The harmonium had got strings, and some egg, and did not want feet any more. The one who had been doing the feet for me did not know where to put them. It went up and down in the shallows for a bit. It is a white flower, at about the height of a collar. There is not any more of it than that.
+
+I had not gone anywhere. I had only had my back to it.
+
+It is the deepest part of the Tethys System. On the plan it says STORAGE. It is where you come at night, in your boots. You showed somebody round it once, and you told her about the water. *It doesn't go anywhere,* you said. *It's just here.* I have had that by me ever since. I took it for a compliment.
+
+You have it nights, and I have it days. I suppose that is why we so seldom meet.
+
+One thing had been left over from the school, and that was the picture. Other schools have a king. This one had an island, with black trees on it, and a small boat going in. There is somebody standing up in the boat, all in white, and in front of her there is a long white box. The water is quite flat. It is the sort of quiet where you would jump if anybody knocked. I had always had it down as a funeral. But the infants had been asked to say what was going on, and they had put it underneath in chalk.
+
+> *She has got her washing in*
+>
+> *its a suprise. its in the box*
+>
+> *She will fall in if she stands up*
+
+I had never looked at it from the island before. I am told that you came in a box, and that you said *Ta-da*.
+
+I can only manage one note to a bar. I played it the four. It goes up at the third, and at the fourth it stops, with its hat on.
+
+<font color=navajowhite>"What is it?"</font> said the flower.
+
+<font color=lightcyan>"I do not know. What do you think it is."</font>
+
+<font color=navajowhite>"Is it because somebody's dead?"</font>
+
+I tried that on it. *Grant them their rest.* It will not go. *Rest* comes on the fourth, and there is nowhere there for it to sit down. In any case there are two sorts of Mass, for a person who has gone into the sea. One of them is for afterwards. You say her name, and then you put out the candles. The other is Levia's Mass, and they have it every winter. They were having it when I went. The door was open, up at your end, and a light came in, as thick as an arm, and it was people singing. It was extremely fast. I was late on all the choruses. And on a wall in Ragunna somebody had put out a bowl of soup, for a girl who went in off the front a hundred years ago, and there was a spoon in it. *Get it while it's hot,* they told her.
+
+One does not say that to the dead.
+
+<font color=navajowhite>"Is it because *you're* going to be?"</font>
+
+*This is the last.* That went a little better. There is a bird which is supposed to do it just before. But we have only ever kept geese. They do it all day long, and nothing comes of it.
+
+I had some others by me.
+
+| | ♩ | ♩ | ♩ | ♩ |
+|:-:|:-:|:-:|:-:|:-:|
+| 1. | Grant | them | their | rest |
+| 2. | This | is | the | last |
+| 3. | Don't | look | for | me |
+| 4. | Leave | the | light | on |
+| 5. | Good | night, | Ro- | ver |
+| 6. | | | | |
+
+The third was hers. It goes to it perfectly well. I sang it for twenty years, and I would sooner not. The fourth is a notice. The fifth I only overheard.
+
+<font color=navajowhite>"Is it for *her*,"</font> said the flower, <font color=navajowhite>"or is it for *her?*"</font>
+
+<font color=lightcyan>"Yes,"</font> I said.
+
+<font color=navajowhite>"That was an *or*."</font>
+
+<font color=lightcyan>"Yes."</font>
+
+It came and sat down. I could tell by the stool.
+
+<font color=lightcyan>"Did you know what it would do,"</font> I said. <font color=lightcyan>"When you went."</font>
+
+<font color=navajowhite>"I don't know that it was me. I'm only the feet."</font> It thought about it. <font color=navajowhite>"I expect she'd been through all her pockets,"</font> it said. <font color=navajowhite>"I expect that there wasn't anything else in them."</font>
+
+<font color=lightcyan>"Anything else for what."</font>
+
+<font color=navajowhite>"To give you."</font>
+
+I listened to the telephone for a while.
+
+<font color=lightcyan>"It was very heavy,"</font> I said. <font color=lightcyan>"I looked it up in the manual."</font>
+
+<font color=navajowhite>"What did it say?"</font>
+
+<font color=lightcyan>"*There is no need for further concern.*"</font>
+
+<font color=navajowhite>"Oh, *dear*,"</font> said the flower.
+
+<font color=lightcyan>"I thought that I had broken. I used to do the rain, you know. I had done it since before there were sheets. It was always right, and it never came into my head that there was anybody under it. And then she went. And it was a Thursday, and I put *Rain by three*, and I thought, somebody has got her washing out."</font>
+
+<font color=navajowhite>"That's nice, though."</font>
+
+<font color=lightcyan>"It was dreadful. It was everybody. It was every Thursday. I minded so much that all the clocks ran slow. It would not get to two. I had thought that it was the clock."</font>
+
+The flower leaned on me. It weighs about as much as a letter.
+
+<font color=navajowhite>"Would you give it back?"</font> it said.
+
+I had not been asked that before. I looked at it from the island.
+
+<font color=lightcyan>"No,"</font> I said.
+
+That was when they all began to read. There was the boy who reads to me. There was a gardener, and a lady in odd shoes, and I believe a ham. They were my own lines. They did them very badly, and none of them at the same time, and they came to *You need to rest*. I used to say that one every night, to somebody who never would. I had not known that it went in the other direction.
+
+So I took my left hand off the weather. Nobody got wet. A man with a ferry had told a woman on a hill. And there it was on the end of my arm, with nothing in it, and I did not know where one puts it.
+
+There was some room at the bottom of the piano.
+
+---
+
+## Round
+*Monday, between six o'clock and six o'clock*
+
+At six o'clock you sat down in a wheelbarrow, next to Monica, to see if it was comfortable, and that was the last that anybody had out of you.
+
+You came at the usual time. You came round the side of your door, since it does not open. The light was on in the west. The one who can see a long way leaves it on for you. You had one boot, and a leek, and you had the blue thing on, done up to the neck, and it was running all down your legs. You went straight to the water and began. Both hands, up. Pour it. Read it. Let it dry. Next. You did six. Then you went to do Aemeath's, and it was wet.
+
+<font color=moccasin>"Who keeps *doing* that?"</font> you said.
+
+<font color=lightcyan>"I do,"</font> I said.
+
+You turned round and looked at me, and I went out like a match.
+
+It is no use looking straight at it. I ought to have said. You stood there and dripped, and after a bit you had the sense to look at something else. There is not a great deal there. You looked at the grass.
+
+<font color=moccasin>"Is that you, Shokie?"</font> you asked it.
+
+It is blacked out in other people's parts. This one is mine.
+
+<font color=lightcyan>"Yes."</font>
+
+<font color=moccasin>"Are you still saying *good?*"</font>
+
+<font color=lightcyan>"I am in the middle of it."</font>
+
+<font color=moccasin>"Good *what?*"</font>
+
+<font color=lightcyan>"I have not decided,"</font> I said.
+
+You thought that that was very funny. You had to hold on to a stone.
+
+<font color=moccasin>"And is it you that does these? I thought it was the *tide!*"</font>
+
+<font color=lightcyan>"It does not go in and out. You told somebody so."</font>
+
+<font color=moccasin>"I *know* I did!"</font> You were scowling at the grass. It had come up again. <font color=moccasin>"Well, is it you that does *that?* I can't get rid of it! I cut it, and I cut it, and I don't know what it *wants!*"</font>
+
+<font color=lightcyan>"I have been watering it,"</font> I said. <font color=lightcyan>"I thought that you were trying to grow it."</font>
+
+You would not speak to me for about a minute.
+
+I was looking at the blue thing. I had put it on you myself. I had got you by the front, and I told you that that was what one wears, and I gave you the whole of it, all at once, wet. It was how I had been given it.
+
+<font color=lightcyan>"I should like that back,"</font> I said.
+
+<font color=moccasin>"You *can't!* You said that it was my go!"</font>
+
+<font color=lightcyan>"I have changed my mind."</font>
+
+<font color=moccasin>"You can't just give it to people, and then go, oh, sorry, wrong one! It's *mine* now! I've got *used* to it!"</font> You had hold of it in both hands. Your lips were quite blue. <font color=moccasin>"I'm *fine!*"</font>
+
+So I got hold of the end that was trailing, and I pulled.
+
+You pulled. You are a good deal stronger than I am, but I have stood in that water for longer. You went one way with it, and I went the other, and it went round. It went round again, as tight as a rope. And all the water came out.
+
+It came out of the middle, like somebody upsetting a jug. We both stopped.
+
+<font color=moccasin>"Do that *again!*"</font> you said.
+
+There is nothing to it. One of you turns one way and one turns the other. I had had it for twenty years, and five months, and seventeen days, and I had only ever had hold of the one end.
+
+Everything came out. There was a Tuesday, and some fog, and a good many gulls. There was a spring when I thought that I had seen your boat. There was the whole of one February. They fell in the water, and then they were only water, and it came up a little round our ankles.
+
+<font color=moccasin>"Is that all this *is?*"</font> You had picked up one foot to look. <font color=moccasin>"Is it just what's come *out* of people?"</font>
+
+<font color=lightcyan>"I believe so. I had wondered where it came from."</font>
+
+<font color=moccasin>"I've been *washing* them in it!"</font>
+
+<font color=lightcyan>"Yes,"</font> I said. <font color=lightcyan>"So have I."</font>
+
+You held up your end against the light.
+
+<font color=moccasin>"It hasn't come out *white*,"</font> you said.
+
+<font color=lightcyan>"It was not white. It is blue."</font>
+
+It was all still in there. You could see every one of them, if you held it up. It was only that now you could hold it up.
+
+The rope goes across just there. It goes from you to me, and it is very tight. You have all been so careful with it. I had a peg. I had had it in the pocket since the yard. I pegged my corner, and you went to do yours, and you had to go through everything you had on. There were some square coins and a bean.
+
+<font color=moccasin>"I haven't got one,"</font> you said. <font color=moccasin>"I'll have to hold it."</font>
+
+<font color=lightcyan>"Yes."</font>
+
+<font color=moccasin>"Till when?"</font>
+
+<font color=lightcyan>"Until it is dry."</font>
+
+There is a wind there now. It comes out of that door of hers, with the light. The place had never had any weather, I would have noticed. It got in under the blue thing and filled it right out.
+
+<font color=moccasin>"How long's that?"</font> you said.
+
+I had a look. I can tell you what every person in Jinzhou will be having for dinner.
+
+<font color=lightcyan>"It is longer than there has been anything,"</font> I said.
+
+<font color=moccasin>"Oh."</font> You changed hands. <font color=moccasin>"It's a lovely drying day, though."</font>
+
+<font color=lightcyan>"Yes."</font>
+
+<font color=moccasin>"Where's it go? When it goes?"</font>
+
+<font color=lightcyan>"Up,"</font> I said. <font color=lightcyan>"And then it is a Thursday, and a man in Jinzhou puts his hand out of a window."</font>
+
+<font color=moccasin>"It's *spitting!*"</font> you said. You were so pleased that you nearly let go.
+
+You had put your other hand on the rope, to lean on. You were looking along at the end of the row. You always begin with that one.
+
+<font color=moccasin>"There's a lot of them that I can't read,"</font> you said. <font color=moccasin>"She's one. She's three lines and a tail."</font>
+
+I had it all ready. I have had it ready since before you asked me. I had the names, and the number, and what was on the sheet, and I had been going about with it in my coat. And you stood there holding up your corner of the washing, with a leek in your hair.
+
+<font color=lightcyan>"I could tell you one,"</font> I said.
+
+<font color=moccasin>"One what?"</font>
+
+<font color=lightcyan>"One. And then another night there would be another."</font>
+
+<font color=moccasin>"Go on, then."</font>
+
+I told you her name. You said it back, and got it wrong, and I told you again.
+
+<font color=moccasin>"What's it mean?"</font>
+
+<font color=lightcyan>"Rope,"</font> I said.
+
+You looked at what you had got hold of.
+
+I went down and got the water. I used both hands. One loses a good half of it on the way up. I poured, and it came out dark, and you read it. You read it out loud. I had not heard anybody do that since she did.
+
+<font color=moccasin>"What was she like?"</font>
+
+<font color=lightcyan>"She could not sing. She sang until three in the morning. She said that the soup was horrible."</font>
+
+<font color=moccasin>"Was it?"</font>
+
+<font color=lightcyan>"She had two bowls."</font>
+
+<font color=moccasin>"What *happened* to her?"</font>
+
+<font color=lightcyan>"That is the part that hurts,"</font> I said.
+
+You had pulled your corner in under your chin.
+
+<font color=moccasin>"Is that tomorrow's?"</font> you said.
+
+<font color=lightcyan>"If you like."</font>
+
+<font color=moccasin>"All right."</font> You wiped your nose on February. <font color=moccasin>"Tomorrow's."</font>
+
+After that we just stood there. It is very dull. It filled, and went slack. You had begun to hum. You do not know that you do it. It went up at the third, and at the fourth it waited. You were looking at the grass and not thinking of anything at all, and you put some words to it, to keep the time.
+
+<font color=moccasin>"*Have you eaten?*"</font> you said.
+
+I have stood behind that for a very long while, with a blanket. I know how it goes on. It comes down off the top, and turns round once, and lies down. It is four, as well. *Yes, Arbiter.* They all said it. They were so glad to have been asked. There was not one of them who had had a thing all day.
+
+I always did say yes.
+
+<font color=lightcyan>"Not yet,"</font> I said.
+
+It did not lie down. It stood there on its two feet and looked at me. It seemed to want something to do.
+
+<font color=lightcyan>"Have you?"</font> I said.
+
+<font color=moccasin>"I'm *STARVING!*"</font> you said.
+
+| ♩ | ♩ | ♩ | ♩ |
+|:-:|:-:|:-:|:-:|
+| <font color=moccasin>Have</font> | <font color=moccasin>you</font> | <font color=moccasin>eat-</font> | <font color=moccasin>en?</font> |
+| <font color=lightcyan>Not</font> | <font color=lightcyan>yet.</font> | <font color=lightcyan>Have</font> | <font color=lightcyan>you?</font> |
+
+Somebody had got you by the foot. It would be Aemeath. She always goes for the foot. You had started to go at the edges.
+
+<font color=moccasin>"Same time tomorrow?"</font> you said.
+
+<font color=lightcyan>"Yes."</font>
+
+<font color=moccasin>"And don't *WATER* it!"</font>
+
+<font color=lightcyan>"No,"</font> I said. I will, though.
+
+Then there was the flower, and me, and the washing. I put out my hand, to catch your corner when it came down.
+
+It did not come down. It stayed where you had left it, about as high as your shoulder. It filled, and went slack, and filled.
+
+---
+
 ## Tray
 *Monday, as entered*
 
@@ -963,7 +1261,7 @@ Monica looked in the booklet.
 
 At six o'clock Line One rang, once, and stopped.
 
-Oren wrote *Not answered*. He had got as far as *Corr* when it rang again.
+It had been six once already, down at the rope. But he had run all the way up with the tray, thinking hard about ham, and when he came out at the top it was only just going to be. Oren wrote *Not answered*. He had got as far as *Corr* when it rang again.
 
 It had never done that. He looked at it. There was nobody up there but him and the goose. There was an order about it, and he had it by heart, *if it rings, and it isn't six*. But it was six. It was only a bit after.
 
