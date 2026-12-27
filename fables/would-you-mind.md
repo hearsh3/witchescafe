@@ -975,15 +975,17 @@ Mei stopped.
 
 <font color=royalblue>"That it was filthy,"</font> said Iuno.
 
-<font color=moccasin>"She *promised!*"</font>
+<font color=moccasin>"I don't like saying it."</font>
 
-<font color=royalblue>"She hasn't said a word. You've been giving it to my fern since October. The fern has died."</font>
+<font color=royalblue>"You were getting better at it."</font>
 
 Mei's face had gone scarlet, as far down as you could see.
 
-<font color=moccasin>"Then what did you go on *making* it for?"</font>
+<font color=royalblue>"I don't like your coffee either."</font>
 
-<font color=royalblue>"You went on drinking it,"</font> said Iuno.
+<font color=moccasin>"We'll keep making it."</font>
+
+<font color=royalblue>"We'll keep on drinking it,"</font> said Iuno.
 
 She had to look at something else, so she looked at the newspaper. It was what the eel had come in. It had been hung over a star to dry. There ought to have been a date on it, and the name of a town, but they had come off on the eel. They were still there, all down one side, back to front. It wouldn't keep still.
 

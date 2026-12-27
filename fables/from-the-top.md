@@ -739,19 +739,81 @@ The woman took off her hat.
 
 <font color=moccasin>"Have you got one *as well?*"</font>
 
-<font color=lightsteelblue>"Landlady,"</font> said the woman. <font color=lightsteelblue>"She's been under a hundred years. Folk send theirs down to her. *Keep them warm*, they say, so she does. There's nothing wrong with her. She's only not got a hand free to get up with."</font>
+<font color=lightsteelblue>"Landlady,"</font> said the woman. <font color=lightsteelblue>"She's been under a hundred years. She'd somebody in her bed."</font>
 
-Mei had come right round on the path.
+<font color=moccasin>"*Who?*"</font>
 
-<font color=moccasin>"What do you *do?*"</font>
+<font color=lightsteelblue>"Big fellow. All hands. You'd know him. You had him out of it."</font>
+
+Mei's mouth came open.
+
+<font color=moccasin>"*ALEPH-1?*"</font> she said. *Ssh*, said the heap. <font color=moccasin>"That was somebody's *bed?*"</font>
+
+<font color=lightsteelblue>"It's only the dark. It was always hers. It's all right when she's got it, it's just somewhere to lie down. He'd had it on inside out."</font> The woman rubbed her nose with the back of her glove. <font color=lightsteelblue>"She turned over, the night you did that. We'd been laying her place for a hundred years, and she turned over. And then Wednesday she'd half an apple."</font>
+
+She was very offhand about it. Her ears had gone pink. She'd got a paper out of the lining of the hat, and it was written on both sides, in violet, and there seemed to be notes at the bottom.
+
+<font color=lightsteelblue>"I'm to say something,"</font> she said. <font color=lightsteelblue>"We all put in."</font>
+
+<font color=moccasin>"What *for?* I was only getting *Amy!*"</font>
+
+<font color=lightsteelblue>"I know you were. You said nine minutes and a half. You were fourteen."</font>
+
+<font color=moccasin>"How do *you* know?"</font>
+
+<font color=lightsteelblue>"We'd got our backs against the door,"</font> said the woman.
+
+Mei hadn't let go of the rope. She did it with the other arm, and the cup. She got the woman round the neck, and the hat went.
+
+<font color=moccasin>"That was *YOU!*"</font> she said. <font color=moccasin>"I came back up, and there was still a *door!* I've thought about that for *ages!* I never knew who to… Thank you! Oh, *thank* you! Thank you, thank you—"</font>
+
+It was very wet. The woman sat there with both her arms held out, like somebody being measured. She'd still got hold of the paper. The violet had begun to run.
+
+<font color=lightsteelblue>"I was meant to do that,"</font> she said, into Mei's hair. <font color=lightsteelblue>"I had it written down."</font>
+
+<font color=moccasin>"Well, I got in *first!*"</font>
+
+<font color=lightsteelblue>"Aye,"</font> said the woman. <font color=lightsteelblue>"You did, and all."</font>
+
+She fished for her hat, and put what was left of the paper back in it. She was looking at the arm with the boot.
+
+<font color=lightsteelblue>"Is that her?"</font>
+
+<font color=moccasin>"That's her."</font>
+
+<font color=lightsteelblue>"She sang, down there. Ten years. It was three notes, mostly. One of ours used to dance to it."</font> She had brought her voice right down. <font color=lightsteelblue>"We never knew what to call her."</font>
+
+<font color=moccasin>"Amy,"</font> said Mei.
+
+<font color=lightsteelblue>"Amy,"</font> said the woman. She put her weight on it a bit at a time, as you would with a stair. <font color=lightsteelblue>"Does she sleep?"</font>
+
+<font color=moccasin>"If there's a light on."</font>
+
+<font color=lightsteelblue>"Ours is the other way about,"</font> said the woman.
+
+<font color=mistyrose>"Whazzit?"</font> said the heap, and it threw the boot. It went past Aalto's ear.
+
+<font color=lightsteelblue>"We've got one like that under the floor. She's not ours. She's only stopping there till she's fetched. You can hear her on the stairs, going up and down. She's just the one boot."</font>
+
+<font color=moccasin>"They all *do* that,"</font> said Mei. <font color=moccasin>"Who's fetching her?"</font>
+
+The woman scratched her neck.
+
+<font color=lightsteelblue>"That's not my story,"</font> she said. <font color=lightsteelblue>"You'll get a call."</font>
+
+<font color=moccasin>"But if she's got her bed back,"</font> said Mei, <font color=moccasin>"your lady. Why doesn't she get up?"</font>
+
+<font color=lightsteelblue>"Folk send theirs down to her. *Keep them warm*, they say, so she does. There's nothing wrong with her now. She's only not got a hand free to do it with."</font>
+
+<font color=moccasin>"So what do you *do?*"</font>
 
 <font color=lightsteelblue>"Lay her place."</font>
 
 <font color=moccasin>"Does she come?"</font>
 
-<font color=lightsteelblue>"She had half an apple, Wednesday."</font> She was very offhand about it. Her ears had gone pink.
+<font color=lightsteelblue>"She will,"</font> said the woman.
 
-<font color=moccasin>"Ours is saying a word,"</font> said Mei. <font color=moccasin>"She's got as far as *good*."</font>
+<font color=moccasin>"Ours is saying a word,"</font> Mei told her. <font color=moccasin>"She's got as far as *good*."</font>
 
 The hand stopped on the rope.
 
@@ -785,7 +847,7 @@ She sat down on the path, and got the kettle off her saw.
 
 <font color=moccasin>"What's yours like?"</font>
 
-<font color=lightsteelblue>"Particular. Won't have the tea. She sits up nights with ours, so the girl can get some sleep, and she tells her when she's back."</font>
+<font color=lightsteelblue>"Particular. Won't have the tea. She sits up nights with ours, so that our writer can get some sleep, and she tells her when she's back."</font>
 
 <font color=moccasin>"That's *lovely!*"</font>
 
@@ -873,9 +935,9 @@ Aalto had had his notebook out for some time. He put it back in his pocket.
 
 <font color=mediumaquamarine>"What do we owe *you?*"</font> he said, at the bend.
 
-<font color=lightsteelblue>"Nothing."</font>
+<font color=lightsteelblue>"Nothing. She's in credit."</font>
 
-He went cold all down his back. He'd been in the trade a long time, and he had only ever seen that on the really big ones.
+He went cold all down his back. He'd been in the trade a long time, and he had never once seen a bill that way up.
 
 <font color=lightsteelblue>"Only, if you do get yours up,"</font> said the woman. She was doing something to the strap of the saw. It didn't seem to need it. <font color=lightsteelblue>"You might send word how."</font>
 
