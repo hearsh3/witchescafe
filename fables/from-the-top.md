@@ -1,5 +1,5 @@
 # From the Top
-### *in parts, for clipboard, lid, cup, telephone and one other*
+### *in parts, for clipboard, lid, cup, telephone, saw (ad lib.) and one other*
 
 ---
 
@@ -676,6 +676,225 @@ Mei wrote it. It took her a long time. She leaned on it so hard that it went thr
 
 ---
 
+## Saw
+*Sunday, very late, ad lib.*
+
+It was ten past three, and nothing had rung. Aalto was sitting on the end of the mole with his collar up, being the coast.
+
+He'd got the fog out as far as the second buoy. Nothing had come through it since the cheese. He'd had offers.
+
+Then the sea got up in front of him, quite slowly, like somebody getting out of an armchair. It was a jellyfish. It was about the size of a bandstand, and there was a woman sitting on the top of it in a three-cornered hat, eating a pasty.
+
+<font color=lightsteelblue>"Morning,"</font> she said.
+
+<font color=mediumaquamarine>"We're shut,"</font> said Aalto.
+
+<font color=lightsteelblue>"Aye,"</font> she said. <font color=lightsteelblue>"I came under."</font>
+
+⁂
+
+He told it several ways, afterwards. He told Monica that there had been a form. He told Amy that there'd been a saw, six foot if it was an inch, and that it was *running*. He told Oren that there was a certain type of woman, buddy, and a certain type of light, and a man might be looked at; and Oren said, what type? And he'd had to go and see about the ham.
+
+There was a saw. It was slung on her back, and it had a kettle on it. And she did look at him. She came along the mole in her sea-boots and stood a good deal nearer than people do. She had red eyes. She put two fingers under his chin, and tipped it to the lamp.
+
+Aalto breathed in.
+
+<font color=lightsteelblue>"You're leaking,"</font> she said.
+
+<font color=mediumaquamarine>"That's the *fog!*"</font>
+
+<font color=lightsteelblue>"I can see it's fog. It's coming out of your neck. D'you want it caulking?"</font>
+
+He did up his top button.
+
+<font color=mediumaquamarine>"It's forty to land,"</font> said Aalto. <font color=mediumaquamarine>"It's sixty to be told where you've landed. It's a hundred and—"</font>
+
+<font color=lightsteelblue>"Can I go down?"</font> said the woman.
+
+<font color=mediumaquamarine>"What?"</font>
+
+<font color=lightsteelblue>"Downstairs. Can I go down, and have a look at her?"</font>
+
+He'd been bribed. He had been threatened, and wept on, and once there'd been a bishop. He went through all his pockets for the price of that one, and he hadn't got it. Nobody had ever just *asked*.
+
+<font color=mediumaquamarine>"…Wipe your feet,"</font> said Aalto.
+
+⁂
+
+You had to think about something. She thought about washers. They were there before he'd got his hat straight.
+
+It was all a heap down there, and an arm out of it with a boot in its hand. Mei had the watch. She was sitting up against the post with the cup, and she'd got that wet thing round her. He had put a blanket over it three times. It slid off.
+
+The woman took off her hat.
+
+<font color=lightsteelblue>"Evening,"</font> she said to the rope. Then she said it to Mei.
+
+<font color=moccasin>"Hello!"</font> said Mei. <font color=moccasin>"Are you about the goat?"</font>
+
+<font color=lightsteelblue>"I'm about the water. I was doing the cups, and the tap coughed, and there was you in it. You were telling a man to put his hand out."</font> She had squatted down. She laid her palm on the rope, the way you would on a horse. <font color=lightsteelblue>"It turned over, Saturday. All our plates slid. I thought that it was ours. Then I thought, no, that's next door."</font>
+
+<font color=moccasin>"What's next door?"</font>
+
+<font color=lightsteelblue>"You are. It's all the one water, when you're down."</font>
+
+<font color=moccasin>"Have you got one *as well?*"</font>
+
+<font color=lightsteelblue>"Landlady,"</font> said the woman. <font color=lightsteelblue>"She's been under a hundred years. Folk send theirs down to her. *Keep them warm*, they say, so she does. There's nothing wrong with her. She's only not got a hand free to get up with."</font>
+
+Mei had come right round on the path.
+
+<font color=moccasin>"What do you *do?*"</font>
+
+<font color=lightsteelblue>"Lay her place."</font>
+
+<font color=moccasin>"Does she come?"</font>
+
+<font color=lightsteelblue>"She had half an apple, Wednesday."</font> She was very offhand about it. Her ears had gone pink.
+
+<font color=moccasin>"Ours is saying a word,"</font> said Mei. <font color=moccasin>"She's got as far as *good*."</font>
+
+The hand stopped on the rope.
+
+<font color=lightsteelblue>"Has she,"</font> said the woman.
+
+<font color=moccasin>"Why?"</font>
+
+<font color=lightsteelblue>"Ours came out with one on Saturday. We couldn't make head or tail of it. It's only got a back end."</font>
+
+<font color=moccasin>"What *is* it?"</font>
+
+The woman looked at the rope, and at Mei, like someone with a part in her hand who isn't sure which way up it goes in.
+
+<font color=lightsteelblue>"It'll keep,"</font> she said.
+
+She sat down on the path, and got the kettle off her saw.
+
+<font color=lightsteelblue>"What I came for,"</font> she said, <font color=lightsteelblue>"is, we do a mass. We could do you one. It wants five and a hat. There's a sort for when they've died, and there's a sort that they do themselves, just before. It's mostly the same notes. It's only who's facing which way."</font>
+
+<font color=mediumaquamarine>"What does it do?"</font> said Aalto.
+
+<font color=lightsteelblue>"Shuts the door, so it won't bang. We'd had to give it up. There was nobody for the top line. But we've a fiddle now."</font>
+
+<font color=moccasin>"I know a fiddler!"</font> said Mei.
+
+<font color=lightsteelblue>"Do you."</font>
+
+<font color=moccasin>"She's ever so good. She can't stand me. I don't know where she's got to, she just went. She said that she'd leave the light on."</font>
+
+<font color=lightsteelblue>"They do say that,"</font> said the woman.
+
+<font color=moccasin>"What's yours like?"</font>
+
+<font color=lightsteelblue>"Particular. Won't have the tea. She sits up nights with ours, so the girl can get some sleep, and she tells her when she's back."</font>
+
+<font color=moccasin>"That's *lovely!*"</font>
+
+<font color=lightsteelblue>"I shouldn't let her hear you."</font>
+
+Aalto was looking at the gloves. They were black kid. They were Ragunna work, and they'd been cut for somebody with fingers like a candlestick, and there was rosin on them, under the grease. A person with hands like that had left a certain firm in the autumn without giving notice. He knew of four people who'd buy him a house for the address.
+
+<font color=mediumaquamarine>"What's her name?"</font> he said. <font color=mediumaquamarine>"This fiddler."</font>
+
+<font color=lightsteelblue>"She's new,"</font> said the woman.
+
+<font color=mediumaquamarine>"That's not what I asked you, buddy."</font>
+
+<font color=lightsteelblue>"No."</font>
+
+He could generally tell. It was what he did for a living. He had a good long look, and it was like looking at the side of a boat. Either she'd no idea in the world, or she was having the best night out of her life.
+
+<font color=moccasin>"Would I *know* her?"</font> said Mei.
+
+<font color=lightsteelblue>"I couldn't say."</font>
+
+<font color=mediumaquamarine>"Couldn't, or won't?"</font> said Aalto.
+
+<font color=lightsteelblue>"Aye,"</font> said the woman. She'd found a bit of chalk. <font color=lightsteelblue>"Who's it for, then? I've to put a name."</font>
+
+<font color=moccasin>"It isn't for *anybody!* She isn't *DEAD!*"</font>
+
+<font color=lightsteelblue>"No, not her. She's got a tune on. But somebody is."</font> She nodded up the rope. <font color=lightsteelblue>"You don't get water like that off a person who's gone out for a loaf. That's a wake, down there. She's been sat up with somebody for years. Who's she lost?"</font>
+
+It dripped. Mei had got her chin down on her knees.
+
+<font color=moccasin>"Me,"</font> she said. <font color=moccasin>"Only it wasn't. There was one before. They all keep on giving me her *things*."</font>
+
+The woman turned her hat round by the brim.
+
+<font color=lightsteelblue>"I was on a wreck once,"</font> she said. <font color=lightsteelblue>"There was a girl on it. I'd been a month on there with her, talking. And a lady waded in, in all her skirts, and had a look, and said, *She's drowned.* And then she said, *Who came up?*"</font>
+
+<font color=moccasin>"What did you *say?*"</font>
+
+<font color=lightsteelblue>"I couldn't. She waited, though."</font>
+
+She waited. She was extraordinarily good at it. The tune went along, and tried a door, and tried the next one. Aalto found that he had got his own name ready.
+
+<font color=moccasin>"Mei,"</font> said Mei.
+
+<font color=lightsteelblue>"Well, then,"</font> said the woman, and she put the chalk away. <font color=lightsteelblue>"I can't do it for you. It's not your funeral."</font>
+
+She might have been telling her that it was the wrong platform.
+
+<font color=lightsteelblue>"It's hers,"</font> she said. <font color=lightsteelblue>"She's the family. If she wants it she's only to ask, and we'll come. And I'd give her that back, when you see her."</font> She meant the wet thing. <font color=lightsteelblue>"That was never your size."</font>
+
+<font color=moccasin>"But I *said* I'd have it!"</font> Mei had got it bunched up in both fists. It was running down her wrists. <font color=moccasin>"I can't just go, *oh, well, not me!* I've got her *hands!* Didn't you keep *any?*"</font>
+
+<font color=lightsteelblue>"I kept the hat,"</font> said the woman.
+
+She put it on, to show her. It was a good hat.
+
+<font color=lightsteelblue>"Is there anything owing?"</font> she said.
+
+<font color=moccasin>"What, money?"</font>
+
+<font color=lightsteelblue>"Anything. What she was sorry about, that's hers. It goes down with her. But if there's anyone that she did a bad turn to, they'll come to the house. They can't go anywhere else."</font>
+
+<font color=moccasin>"Oh, *that!*"</font> Mei wiped her nose. She'd sat up. <font color=moccasin>"I know how you do *that!* Iuiu does it, she's got a list. You go round, and you say it was you. And they shout. There's one who's going to have her up on a roof, handing nails."</font>
+
+<font color=lightsteelblue>"And then they let her off?"</font>
+
+<font color=moccasin>"*No!*"</font> said Mei. <font color=moccasin>"She just goes back on Fridays."</font>
+
+<font color=lightsteelblue>"There you are, then. You don't get the wreath,"</font> said the woman. <font color=lightsteelblue>"You get the bills."</font>
+
+<font color=moccasin>"Who do I owe?"</font>
+
+The woman didn't answer that. She had put her hand down on the path, to get up. She moved it along a bit, and stopped, and moved it again. She looked back the way they'd come.
+
+<font color=lightsteelblue>"Who laid your steps?"</font> she said.
+
+<font color=moccasin>"I don't know. Why?"</font>
+
+<font color=lightsteelblue>"They're on their faces,"</font> said the woman.
+
+Aalto had had his notebook out for some time. He put it back in his pocket.
+
+⁂
+
+<font color=mediumaquamarine>"What do we owe *you?*"</font> he said, at the bend.
+
+<font color=lightsteelblue>"Nothing."</font>
+
+He went cold all down his back. He'd been in the trade a long time, and he had only ever seen that on the really big ones.
+
+<font color=lightsteelblue>"Only, if you do get yours up,"</font> said the woman. She was doing something to the strap of the saw. It didn't seem to need it. <font color=lightsteelblue>"You might send word how."</font>
+
+<font color=moccasin>"What's she *called?*"</font> Mei shouted after them. <font color=moccasin>"Your one! I'll put her on the *sheet!*"</font>
+
+<font color=lightsteelblue>"It's only short,"</font> said the woman. <font color=lightsteelblue>"I had it on Wednesday."</font> She stood there with her eyes shut, and her lips together. Then she shook her head. She felt about in her coat, and put something in Aalto's hand.
+
+<font color=lightsteelblue>"Give her that,"</font> she said. <font color=lightsteelblue>"She'll be wanting her arms."</font>
+
+It was a clothes peg. It was driftwood, and somebody had made it with a knife in about four goes. He turned it over, to see what it would fetch. By the time he looked up she was thinking about washers, and there was only the kettle, going away round the corner by itself.
+
+Mei had the cup up to her mouth. She was telling it about the jellyfish, a biscuit to a word. The blanket was on the floor.
+
+Aalto picked it up. He looked round at the heap, to see if anyone was awake. Then he put it over the wet thing for the fourth time, and pegged it, at the back, where she wouldn't see.
+
+He put it down under sundries.
+
+---
+
 ## All
 *Monday*
 
@@ -927,7 +1146,11 @@ I can only manage one note to a bar. I played it the four. It goes up at the thi
 
 <font color=navajowhite>"Is it because somebody's dead?"</font>
 
-I tried that on it. *Grant them their rest.* It will not go. *Rest* comes on the fourth, and there is nowhere there for it to sit down. In any case there are two sorts of Mass, for a person who has gone into the sea. One of them is for afterwards. You say her name, and then you put out the candles. The other is Levia's Mass, and they have it every winter. They were having it when I went. The door was open, up at your end, and a light came in, as thick as an arm, and it was people singing. It was extremely fast. I was late on all the choruses. And on a wall in Ragunna somebody had put out a bowl of soup, for a girl who went in off the front a hundred years ago, and there was a spoon in it. *Get it while it's hot,* they told her.
+<font color=lightcyan>"Somebody is,"</font> I said.
+
+I had not said that to anyone. It is quite short. The flower did not seem to mind.
+
+A lady had been about it already. She came to your end of the rope in the night, and took off her hat to me. They would do it properly, with five and a fiddle, and I had only to ask. So I tried it. *Grant them their rest.* It will not go. *Rest* comes on the fourth, and there is nowhere there for it to sit down. In any case there are two sorts of Mass, for a person who has gone into the sea. One of them is for afterwards. You say her name, and then you put out the candles. The other is Levia's Mass, and they have it every winter. They were having it when I went. The door was open, up at your end, and a light came in, as thick as an arm, and it was people singing. It was extremely fast. I was late on all the choruses. And on a wall in Ragunna somebody had put out a bowl of soup, for a girl who went in off the front a hundred years ago, and there was a spoon in it. *Get it while it's hot,* they told her.
 
 One does not say that to the dead.
 
@@ -1182,7 +1405,9 @@ Somebody had got you by the foot. It would be Aemeath. She always goes for the f
 
 Then there was the flower, and me, and the washing. I put out my hand, to catch your corner when it came down.
 
-It did not come down. It stayed where you had left it, about as high as your shoulder. It filled, and went slack, and filled.
+It did not come down. It stayed where you had left it, about as high as your shoulder. There was a peg in it, at the back, where you would not have seen. It was not one of mine.
+
+It filled, and went slack, and filled.
 
 ---
 
